@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi there, I'm Ramya 👋
 
-<!--
-**ramya-07-bit/ramya-07-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👩‍💻 About Me
+I am a final-year Computer Science student passionate about Frontend Development and building responsive, user-friendly web applications.
 
-Here are some ideas to get you started:
+🌱 Currently learning:
+- React.js
+- Next.js
+- JavaScript
+- TypeScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💻 Skills:
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Next.js
+- Bootstrap
+- Tailwind CSS
+- Git
+- GitHub
+
+🎯 Career Goal:
+To begin my career as a Frontend Developer and build modern, impactful web applications.
+
+## 🚀 Projects
+Projects will be added here as I complete them.
+
+## 📫 Connect with Me
+- LinkedIn:www.linkedin.com/in/m-k-ramya-67a862294
+- Email: ramyamk971@example.com
+
+⭐ Thank you for visiting my profile!
